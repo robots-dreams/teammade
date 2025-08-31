@@ -8,7 +8,7 @@ class RoleSelect
 {
     public function __toString(): string
     {
-        $html = '<select>';
+        $html = '<select id="role">';
         foreach (RoleEnum::cases() as $value) {
             $html .= sprintf('<option>%s</option>', $value->value);
         }

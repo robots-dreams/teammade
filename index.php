@@ -19,58 +19,23 @@ require __DIR__ . '/vendor/autoload.php';
     <link href="public/css/styles.css" rel="stylesheet">
 </head>
 <body>
-<table>
-    <tr>
-        <th>
-            Du bist nun ein
-        </th>
-        <td>
-            <?= new RoleSelect() ?>
-        </td>
-    </tr>
-    <tr>
-        <th>
-            Deine Zielgruppe sind
-        </th>
-        <td>
-            <?= new TargetAudienceSelect() ?>
-        </td>
-    </tr>
-    <tr>
-        <th>
-            Schreibe deine Antwort in folgendem Schreibstil:
-        </th>
-        <td>
-            <?= new WriteStyleSelect() ?>
-        </td>
-    </tr>
-    <tr>
-        <th>
-            Hier ist der Textinput:
-        </th>
-        <td>
-            Finde Keywords für ein Test
-        </td>
-    </tr>
-    <tr>
-        <th>
-            Hier ist deine Aufgabe:
-        </th>
-        <td>
-            Dies ist noch ein Test
-        </td>
-    </tr>
-    <tr>
-        <th>
-            Gib die Antwort aus als
-        </th>
-        <td>
-            <?= new FormatSelect() ?>
-        </td>
-    </tr>
-</table>
+<h3>Contact Form</h3>
+<div class="container">
+    <form action="">
+        <label for="role">Du bist nun ein:</label>
+        <?= new RoleSelect() ?>
+        <label for="target_audience">Deine Zielgruppe ist:</label>
+        <?= new TargetAudienceSelect() ?>
+        <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
+        <?= new WriteStyleSelect() ?>
+        <label for="text">Hier ist deine Aufgabe:</label>
+        <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" style="height:200px"></textarea>
+        <label for="format">Gib die Antwort aus als:</label>
+        <?= new FormatSelect() ?>
 
+        <input type="submit" value="Submit">
+    </form>
+</div>
 <script src="public/js/scripts.js"></script>
 </body>
-
 </html>

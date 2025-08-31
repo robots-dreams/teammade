@@ -8,7 +8,7 @@ class WriteStyleSelect
 {
     public function __toString(): string
     {
-        $html = '<select>';
+        $html = '<select id="write_style">';
         foreach (WriteStyleEnum::cases() as $value) {
             $html .= sprintf('<option>%s</option>', $value->value);
         }

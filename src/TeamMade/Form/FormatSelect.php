@@ -8,7 +8,7 @@ class FormatSelect
 {
     public function __toString(): string
     {
-        $html = '<select>';
+        $html = '<select id="format">';
         foreach (FormatEnum::cases() as $value) {
             $html .= sprintf('<option>%s</option>', $value->value);
         }
