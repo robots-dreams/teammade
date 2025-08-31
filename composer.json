@@ -1,0 +1,15 @@
+{
+    "name": "robots-dreams/teammade",
+    "description": "A little assistant to create AI prompts.",
+    "type": "project",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "RobotsDreams\\": "src\\"
+        }
+    }
+}
