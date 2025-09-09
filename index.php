@@ -29,12 +29,16 @@ require __DIR__ . '/vendor/autoload.php';
         <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
         <?= new WriteStyleSelect() ?>
         <label for="text">Hier ist deine Aufgabe:</label>
-        <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" style="height:200px"></textarea>
+        <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" rows="15"></textarea>
         <label for="format">Gib die Antwort aus als:</label>
         <?= new FormatSelect() ?>
 
         <input type="submit" value="Submit">
     </form>
+</div>
+<div class="container">
+    <label for="result">Ergebnis:</label>
+    <textarea id="result" name="result" rows="40"></textarea>
 </div>
 <script src="public/js/scripts.js"></script>
 </body>
