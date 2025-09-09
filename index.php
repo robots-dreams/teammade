@@ -19,22 +19,19 @@ require __DIR__ . '/vendor/autoload.php';
     <link href="public/css/styles.css" rel="stylesheet">
 </head>
 <body>
-<h3>Contact Form</h3>
 <div class="container">
-    <form action="">
-        <label for="role">Du bist nun ein:</label>
-        <?= new RoleSelect() ?>
-        <label for="target_audience">Deine Zielgruppe ist:</label>
-        <?= new TargetAudienceSelect() ?>
-        <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
-        <?= new WriteStyleSelect() ?>
-        <label for="text">Hier ist deine Aufgabe:</label>
-        <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" rows="15"></textarea>
-        <label for="format">Gib die Antwort aus als:</label>
-        <?= new FormatSelect() ?>
+    <label for="role">Du bist nun ein:</label>
+    <?= new RoleSelect() ?>
+    <label for="target_audience">Deine Zielgruppe ist:</label>
+    <?= new TargetAudienceSelect() ?>
+    <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
+    <?= new WriteStyleSelect() ?>
+    <label for="text">Hier ist deine Aufgabe:</label>
+    <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" rows="15"></textarea>
+    <label for="format">Gib die Antwort aus als:</label>
+    <?= new FormatSelect() ?>
 
-        <input type="submit" value="Submit">
-    </form>
+    <button role="button" value="Submit">Generate!</button>
 </div>
 <div class="container">
     <label for="result">Ergebnis:</label>
