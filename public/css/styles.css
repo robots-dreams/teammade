@@ -177,3 +177,7 @@ div.logoDiv {
     display: flex;
     justify-content: center;
 }
+
+#result {
+    font-size: 25px;
+}

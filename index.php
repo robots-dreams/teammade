@@ -47,7 +47,7 @@ require __DIR__ . '/vendor/autoload.php';
 </div>
 <div class="container">
     <label for="result">Ergebnis:</label>
-    <textarea id="result" name="result" rows="40"></textarea>
+    <textarea id="result" name="result" rows="20"></textarea>
 </div>
 <script src="public/js/scripts.js"></script>
 </body>
