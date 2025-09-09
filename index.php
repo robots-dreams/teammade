@@ -19,6 +19,12 @@ require __DIR__ . '/vendor/autoload.php';
     <link href="public/css/styles.css" rel="stylesheet">
 </head>
 <body>
+<div class="logoDiv">
+    <h1>
+        <img src="public/img/logo.png" class="logo" alt="Awesome Logo of the TeamMade">
+    </h1>
+</div>
+
 <div class="container">
     <label for="role">Du bist nun ein:</label>
     <?= new RoleSelect() ?>

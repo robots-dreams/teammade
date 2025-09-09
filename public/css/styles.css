@@ -164,3 +164,15 @@ button:hover .button-inner span {
 button:active .button-inner {
     transform: scale(0.975);
 }
+
+.logo {
+    width:540px;
+    height: auto;
+    background-color: #f2f2f2;
+    border-radius: 25px;
+}
+
+div.logoDiv {
+    display: flex;
+    justify-content: center;
+}
