@@ -27,11 +27,17 @@ require __DIR__ . '/vendor/autoload.php';
     <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
     <?= new WriteStyleSelect() ?>
     <label for="text">Hier ist deine Aufgabe:</label>
-    <textarea id="text" name="text" placeholder="Hier ist deine Aufgabe:" rows="15"></textarea>
+    <textarea id="text" name="text" rows="15"></textarea>
     <label for="format">Gib die Antwort aus als:</label>
     <?= new FormatSelect() ?>
 
-    <button role="button" value="Submit">Generate!</button>
+    <button value="Submit">
+        <div class="button-outer">
+            <div class="button-inner">
+                <span>Los!</span>
+            </div>
+        </div>
+    </button>
 </div>
 <div class="container">
     <label for="result">Ergebnis:</label>
