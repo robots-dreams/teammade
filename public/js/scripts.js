@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         result.value = [
             `Du bist nun ein ${role}.`,
-            `Deine Zielgruppe sind: ${audience}.`,
+            `Deine Zielgruppe ist: ${audience}.`,
             `Schreibe deine Antwort in folgendem Schreibstil: ${style}.`,
             `Deine Aufgabe ist die Folgende: ${task}`,
             `Gib die Antwort als ${format} aus.`
