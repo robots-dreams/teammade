@@ -49,6 +49,7 @@ button {
     background-color: rgba(0, 0, 0, 0.75);
     box-shadow: -0.15em -0.15em 0.15em -0.075em rgba(5, 5, 5, 0.25),
     0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+    float: right;
 }
 
 button::after {
