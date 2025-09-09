@@ -10,11 +10,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const format = document.querySelector("#format").value;
 
         result.value = [
-            `Rolle: ${role}`,
-            `Zielgruppe: ${audience}`,
-            `Schreibstil: ${style}`,
-            `Aufgabe: ${task}`,
-            `Ausgabeformat: ${format}`
+            `Du bist nun ein ${role}.`,
+            `Deine Zielgruppe sind: ${audience}.`,
+            `Schreibe deine Antwort in folgendem Schreibstil: ${style}.`,
+            `Deine Aufgabe ist die Folgende: ${task}`,
+            `Gib die Antwort als ${format} aus.`
         ].join("\n");
     });
 });
