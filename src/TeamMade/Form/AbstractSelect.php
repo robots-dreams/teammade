@@ -17,7 +17,7 @@ abstract class AbstractSelect implements Stringable
     public function __toString(): string
     {
         $html = sprintf('<select id="%s">', $this->id);
-        $html .= sprintf('<option>%s</option>', self::OMIT_FIELD_STRING);
+        $html .= sprintf('<option selected="selected">%s</option>', self::OMIT_FIELD_STRING);
         foreach ($this->cases as $value) {
             $html .= sprintf('<option>%s</option>', $value->value);
         }

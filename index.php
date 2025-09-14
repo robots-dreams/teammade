@@ -26,28 +26,32 @@ require __DIR__ . '/vendor/autoload.php';
     </h1>
 </div>
 
-<div class="container">
-    <label for="role">Du bist nun ein:</label>
-    <?= new RoleSelect() ?>
-    <label for="target_audience">Deine Zielgruppe ist:</label>
-    <?= new TargetAudienceSelect() ?>
-    <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
-    <?= new WriteStyleSelect() ?>
-    <label for="text">Hier ist deine Aufgabe:</label>
-    <textarea id="text" name="text" rows="5"></textarea>
-    <label for="format">Gib die Antwort aus als:</label>
-    <?= new FormatSelect() ?>
-    <label for="temperasture">Temperatur:</label>
-    <?= new TemperatureSelect() ?>
+<form>
+    <div class="container">
+        <label for="role">Du bist nun ein:</label>
+        <?= new RoleSelect() ?>
+        <label for="target_audience">Deine Zielgruppe ist:</label>
+        <?= new TargetAudienceSelect() ?>
+        <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
+        <?= new WriteStyleSelect() ?>
+        <label for="text">Hier ist deine Aufgabe:</label>
+        <textarea id="text" name="text" rows="5"></textarea>
+        <label for="format">Gib die Antwort aus als:</label>
+        <?= new FormatSelect() ?>
+        <label for="temperasture">Temperatur:</label>
+        <?= new TemperatureSelect() ?>
 
-    <button value="Submit">
-        <div class="button-outer">
-            <div class="button-inner">
-                <span>Los!</span>
+        <input type="reset">
+
+        <button value="Submit">
+            <div class="button-outer">
+                <div class="button-inner">
+                    <span>Los!</span>
+                </div>
             </div>
-        </div>
-    </button>
-</div>
+        </button>
+    </div>
+</form>
 <div class="container">
     <label for="result">Ergebnis:</label>
     <textarea id="result" name="result" rows="18"></textarea>

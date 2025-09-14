@@ -2,7 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const button = document.querySelector("button[value='Submit']");
     const result = document.querySelector("#result");
 
-    button.addEventListener("click", () => {
+    button.addEventListener("click", (event) => {
+        event.preventDefault();
+
         const role = document.querySelector("#role").value;
         const audience = document.querySelector("#target_audience").value;
         const style = document.querySelector("#write_style").value;
