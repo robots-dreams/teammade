@@ -20,6 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
             temperature !== whateverString ? `Nutze temperature=${temperature}.` : null
         ];
 
-        result.value = parts.filter(Boolean).join("\n");
+        result.value = parts.filter(Boolean).join("\n\n");
     });
 });
