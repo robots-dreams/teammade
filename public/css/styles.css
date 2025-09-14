@@ -87,6 +87,7 @@ button:hover .button-outer {
 }
 
 .button-inner {
+    display: block;
     --inset: 0.035em;
     position: relative;
     z-index: 1;

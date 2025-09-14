@@ -44,11 +44,11 @@ require __DIR__ . '/vendor/autoload.php';
         <input type="reset">
 
         <button value="Submit">
-            <div class="button-outer">
-                <div class="button-inner">
+            <span class="button-outer">
+                <span class="button-inner">
                     <span>Los!</span>
-                </div>
-            </div>
+                </span>
+            </span>
         </button>
     </div>
 </form>
