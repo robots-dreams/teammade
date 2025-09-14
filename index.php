@@ -38,7 +38,7 @@ require __DIR__ . '/vendor/autoload.php';
         <textarea id="text" name="text" rows="5"></textarea>
         <label for="format">Gib die Antwort aus als:</label>
         <?= new FormatSelect() ?>
-        <label for="temperature">Temperatur:</label>
+        <label for="temperature">Temperatur: (Niedriger Wert=Faktisch; Hoher Wert=kreativ)</label>
         <?= new TemperatureSelect() ?>
 
         <input type="reset">
