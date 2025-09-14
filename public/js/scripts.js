@@ -8,13 +8,15 @@ document.addEventListener("DOMContentLoaded", () => {
         const style = document.querySelector("#write_style").value;
         const task = document.querySelector("#text").value;
         const format = document.querySelector("#format").value;
+        const temperature = document.querySelector("#temperature").value;
 
         result.value = [
             `Du bist nun ein ${role}.`,
             `Deine Zielgruppe ist: ${audience}.`,
             `Schreibe deine Antwort in folgendem Schreibstil: ${style}.`,
             `Deine Aufgabe ist die Folgende: ${task}`,
-            `Gib die Antwort als ${format} aus.`
+            `Gib die Antwort als ${format} aus.`,
+            `Nutze temperature=${temperature}.`
         ].join("\n");
     });
 });

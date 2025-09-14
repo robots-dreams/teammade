@@ -3,6 +3,7 @@
 use RobotsDreams\TeamMade\Form\FormatSelect;
 use RobotsDreams\TeamMade\Form\RoleSelect;
 use RobotsDreams\TeamMade\Form\TargetAudienceSelect;
+use RobotsDreams\TeamMade\Form\TemperatureSelect;
 use RobotsDreams\TeamMade\Form\WriteStyleSelect;
 
 require __DIR__ . '/vendor/autoload.php';
@@ -36,6 +37,8 @@ require __DIR__ . '/vendor/autoload.php';
     <textarea id="text" name="text" rows="15"></textarea>
     <label for="format">Gib die Antwort aus als:</label>
     <?= new FormatSelect() ?>
+    <label for="temperasture">Temperatur:</label>
+    <?= new TemperatureSelect() ?>
 
     <button value="Submit">
         <div class="button-outer">
