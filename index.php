@@ -34,7 +34,7 @@ require __DIR__ . '/vendor/autoload.php';
     <label for="write_style">Schreibe deine Antwort in folgendem Schreibstil:</label>
     <?= new WriteStyleSelect() ?>
     <label for="text">Hier ist deine Aufgabe:</label>
-    <textarea id="text" name="text" rows="15"></textarea>
+    <textarea id="text" name="text" rows="5"></textarea>
     <label for="format">Gib die Antwort aus als:</label>
     <?= new FormatSelect() ?>
     <label for="temperasture">Temperatur:</label>
@@ -50,7 +50,7 @@ require __DIR__ . '/vendor/autoload.php';
 </div>
 <div class="container">
     <label for="result">Ergebnis:</label>
-    <textarea id="result" name="result" rows="20"></textarea>
+    <textarea id="result" name="result" rows="18"></textarea>
 </div>
 <script src="public/js/scripts.js"></script>
 </body>
