@@ -4,17 +4,20 @@ namespace RobotsDreams\TeamMade\Form;
 
 use RobotsDreams\TeamMade\Enum\FormatEnum;
 
-class FormatSelect
+class FormatSelect extends AbstractSelect
 {
-    public function __toString(): string
+    public function __construct()
     {
-        $html = '<select id="format">';
-        foreach (FormatEnum::cases() as $value) {
-            $html .= sprintf('<option>%s</option>', $value->value);
-        }
+        parent::__construct($this->getId(), $this->getCases());
+    }
 
-        $html .= '</select>';
+    public function getId(): string
+    {
+        return 'format';
+    }
 
-        return $html;
+    public function getCases(): array
+    {
+        return FormatEnum::cases();
     }
 }

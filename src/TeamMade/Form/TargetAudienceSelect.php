@@ -4,17 +4,20 @@ namespace RobotsDreams\TeamMade\Form;
 
 use RobotsDreams\TeamMade\Enum\TargetAudienceEnum;
 
-class TargetAudienceSelect
+class TargetAudienceSelect extends AbstractSelect
 {
-    public function __toString(): string
+    public function __construct()
     {
-        $html = '<select id="target_audience">';
-        foreach (TargetAudienceEnum::cases() as $value) {
-            $html .= sprintf('<option>%s</option>', $value->value);
-        }
+        parent::__construct($this->getId(), $this->getCases());
+    }
 
-        $html .= '</select>';
+    public function getId(): string
+    {
+        return 'target_audience';
+    }
 
-        return $html;
+    public function getCases(): array
+    {
+        return TargetAudienceEnum::cases();
     }
 }

@@ -4,17 +4,20 @@ namespace RobotsDreams\TeamMade\Form;
 
 use RobotsDreams\TeamMade\Enum\TemperatureEnum;
 
-class TemperatureSelect
+class TemperatureSelect extends AbstractSelect
 {
-    public function __toString(): string
+    public function __construct()
     {
-        $html = '<select id="temperature">';
-        foreach (TemperatureEnum::cases() as $value) {
-            $html .= sprintf('<option>%s</option>', $value->value);
-        }
+        parent::__construct($this->getId(), $this->getCases());
+    }
 
-        $html .= '</select>';
+    public function getId(): string
+    {
+        return 'temperature';
+    }
 
-        return $html;
+    public function getCases(): array
+    {
+        return TemperatureEnum::cases();
     }
 }
