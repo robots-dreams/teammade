@@ -9,14 +9,17 @@ document.addEventListener("DOMContentLoaded", () => {
         const task = document.querySelector("#text").value;
         const format = document.querySelector("#format").value;
         const temperature = document.querySelector("#temperature").value;
+        const whateverString = "[EGAL]";
 
-        result.value = [
-            `Du bist nun ein ${role}.`,
-            `Deine Zielgruppe ist: ${audience}.`,
-            `Schreibe deine Antwort in folgendem Schreibstil: ${style}.`,
-            `Deine Aufgabe ist die Folgende: ${task}`,
-            `Gib die Antwort als ${format} aus.`,
-            `Nutze temperature=${temperature}.`
-        ].join("\n");
+        const parts = [
+            role !== whateverString        ? `Du bist nun ein ${role}.` : null,
+            audience !== whateverString    ? `Deine Zielgruppe ist: ${audience}.` : null,
+            style !== whateverString       ? `Schreibe deine Antwort in folgendem Schreibstil: ${style}.` : null,
+            task !== whateverString        ? `Deine Aufgabe ist die Folgende: ${task}` : null,
+            format !== whateverString      ? `Gib die Antwort als ${format} aus.` : null,
+            temperature !== whateverString ? `Nutze temperature=${temperature}.` : null
+        ];
+
+        result.value = parts.filter(Boolean).join("\n");
     });
 });

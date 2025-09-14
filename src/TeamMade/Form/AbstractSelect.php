@@ -6,6 +6,8 @@ use Stringable;
 
 abstract class AbstractSelect implements Stringable
 {
+    private const OMIT_FIELD_STRING = '[EGAL]';
+
     public function __construct(
         protected readonly string $id,
         protected readonly array $cases
@@ -15,6 +17,7 @@ abstract class AbstractSelect implements Stringable
     public function __toString(): string
     {
         $html = sprintf('<select id="%s">', $this->id);
+        $html .= sprintf('<option>%s</option>', self::OMIT_FIELD_STRING);
         foreach ($this->cases as $value) {
             $html .= sprintf('<option>%s</option>', $value->value);
         }
